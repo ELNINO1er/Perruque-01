@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique — IVOIRE &amp; CO.</title>
+<meta name="description" content="Toutes les perruques IVOIRE & CO. : lisses, bouclées, bob, kinky. Cheveux vierges 100 % humains, livraison 24h à Abidjan.">
+<meta name="theme-color" content="#2d1e1b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="shop">
+<div class="curtain" id="curtain" aria-hidden="true"><span class="logo">IVOIRE &amp; CO.</span></div>
+<div id="shell-top"></div>
+
+<main>
+  <section class="shop-hero">
+    <video src="assets/video/hero-large.mp4" poster="assets/img/poster-hero-large.jpg" autoplay muted loop playsinline preload="auto"></video>
+    <div class="shop-hero__text">
+      <p class="eyebrow">LA COLLECTION</p>
+      <h1>La boutique</h1>
+      <p>Cheveux vierges 100 % humains · Lace HD · Livraison 24h à Abidjan</p>
+    </div>
+  </section>
+
+  <section class="shop container">
+    <div class="shop__bar">
+      <div class="chips" id="catChips" role="tablist" aria-label="Texture">
+        <button data-cat="all" class="is-on">Toutes</button>
+        <button data-cat="lisse">Lisses</button>
+        <button data-cat="ondule">Ondulées</button>
+        <button data-cat="boucle">Bouclées</button>
+        <button data-cat="court">Courtes</button>
+      </div>
+      <div class="shop__tools">
+        <div class="color-filter" id="colorFilter" aria-label="Couleur"></div>
+        <label class="select"><span class="sr-only">Trier</span>
+          <select id="sort">
+            <option value="pop">Popularité</option>
+            <option value="asc">Prix croissant</option>
+            <option value="desc">Prix décroissant</option>
+            <option value="rating">Mieux notées</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="shop__count" id="shopCount" role="status"></p>
+    <div class="shop__grid" id="shopGrid"></div>
+  </section>
+
+  <section class="cta-band">
+    <img src="assets/img/boutique-perruques.jpg" alt="Perruques exposées en boutique" loading="lazy">
+    <div>
+      <p class="eyebrow">CONSEIL PERSONNALISÉ</p>
+      <h2>Vous hésitez entre deux modèles ?</h2>
+      <p>Nos stylistes vous répondent sur WhatsApp 7j/7 de 8h à 21h, ou venez essayer en salon à Cocody Riviera 3.</p>
+      <a class="btn btn--light" href="https://wa.me/2250700000000" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<div id="shell-bottom"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+</html>

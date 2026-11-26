@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commande — IVOIRE &amp; CO.</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2d1e1b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="checkout">
+<div class="curtain" id="curtain" aria-hidden="true"><span class="logo">IVOIRE &amp; CO.</span></div>
+<div id="shell-top"></div>
+
+<main class="checkout container" id="checkout">
+  <ol class="steps" aria-label="Étapes">
+    <li class="done">Panier</li><li class="on">Livraison &amp; paiement</li><li>Confirmation</li>
+  </ol>
+
+  <div class="checkout__grid">
+    <form class="co-form" id="coForm" novalidate>
+      <fieldset>
+        <legend>1. Vos coordonnées</legend>
+        <div class="row2">
+          <label class="field"><span>Nom et prénom *</span><input name="name" autocomplete="name" required maxlength="60"></label>
+          <label class="field"><span>Téléphone (Côte d'Ivoire) *</span>
+            <div class="phone"><b>+225</b><input name="phone" inputmode="numeric" autocomplete="tel-national" placeholder="07 00 00 00 00" required maxlength="14"></div></label>
+        </div>
+        <label class="field"><span>E-mail (facultatif, pour le reçu)</span><input name="email" type="email" autocomplete="email" maxlength="80"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Livraison</legend>
+        <div class="row2">
+          <label class="field"><span>Commune / ville *</span><select name="commune" required id="commune"><option value="">Choisir…</option></select></label>
+          <label class="field"><span>Quartier, repère *</span><input name="address" required maxlength="120" placeholder="Ex. Riviera 3, près de la pharmacie…"></label>
+        </div>
+        <div class="options" id="shipOpts"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Paiement</legend>
+        <div class="options options--pay" id="payOpts">
+          <label class="opt"><input type="radio" name="pay" value="Orange Money" checked><span class="dot" style="background:#ff7900"></span><b>Orange Money</b><small>Paiement sur votre téléphone</small></label>
+          <label class="opt"><input type="radio" name="pay" value="MTN MoMo"><span class="dot" style="background:#ffcc00"></span><b>MTN MoMo</b><small>Paiement sur votre téléphone</small></label>
+          <label class="opt"><input type="radio" name="pay" value="Wave"><span class="dot" style="background:#1dc4ff"></span><b>Wave</b><small>Sans frais</small></label>
+          <label class="opt"><input type="radio" name="pay" value="Moov Money"><span class="dot" style="background:#0066b3"></span><b>Moov Money</b><small>Paiement sur votre téléphone</small></label>
+          <label class="opt" id="cashOpt"><input type="radio" name="pay" value="Espèces à la livraison"><span class="dot" style="background:#2b1d1a"></span><b>À la livraison</b><small>Abidjan uniquement</small></label>
+        </div>
+        <p class="muted">Après validation, notre équipe vous envoie la demande de paiement sur votre numéro. Aucun débit n'est effectué depuis ce site.</p>
+      </fieldset>
+
+      <label class="check"><input type="checkbox" name="cgv" required> J'accepte les <a href="infos.html#cgv" target="_blank" rel="noopener">conditions générales de vente</a></label>
+      <p class="form-msg" id="formMsg" role="alert"></p>
+      <button class="btn btn--dark btn--block btn--lg" type="submit" id="placeOrder">Valider la commande</button>
+    </form>
+
+    <aside class="summary" id="summary">
+      <h3>Récapitulatif</h3>
+      <div class="summary__items" id="sumItems"></div>
+      <form class="promo" id="promoForm"><input name="code" placeholder="Code promo" aria-label="Code promo" autocomplete="off"><button type="submit">Appliquer</button></form>
+      <p class="promo__msg" id="promoMsg" role="status"></p>
+      <dl class="totals">
+        <div><dt>Sous-total</dt><dd id="tSub"></dd></div>
+        <div id="tDiscRow" hidden><dt>Réduction <small id="tCode"></small></dt><dd id="tDisc"></dd></div>
+        <div><dt>Livraison</dt><dd id="tShip"></dd></div>
+        <div class="grand"><dt>Total</dt><dd id="tTotal"></dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+
+<div id="shell-bottom"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/checkout.js"></script>
+</body>
+</html>

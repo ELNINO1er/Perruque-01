@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IVOIRE &amp; CO. — Perruques de luxe à Abidjan</title>
+<meta name="description" content="IVOIRE & CO. : perruques lace en cheveux vierges 100 % humains, pensées pour la femme ivoirienne. Livraison 24h à Abidjan, paiement Orange Money, MTN MoMo, Wave, Moov.">
+<meta name="theme-color" content="#2d1e1b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="home">
+<div class="curtain" id="curtain" aria-hidden="true"><span class="logo">IVOIRE &amp; CO.</span></div>
+<div id="shell-top"></div>
+
+<main id="accueil">
+
+<!-- 1. Héro vidéo -->
+<section class="hero" aria-label="Collections à la une">
+  <div class="hero__slides">
+    <div class="hero__slide is-active">
+      <video class="hero__video" src="assets/video/hero-gauche.mp4" poster="assets/img/poster-hero-gauche.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <video class="hero__video hero__video--2" src="assets/video/hero-droite.mp4" poster="assets/img/poster-hero-droite.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <div class="hero__content">
+        <h2 class="hero__title">OBJECTIF CHEVEUX</h2>
+        <p>Le volume dont vous rêvez, made for Abidjan.</p>
+        <a href="boutique.html" class="btn btn--dark btn--sm">Acheter</a>
+      </div>
+    </div>
+    <div class="hero__slide">
+      <video class="hero__video" src="assets/video/hero-large.mp4" poster="assets/img/poster-hero-large.jpg" muted loop playsinline preload="metadata"></video>
+      <video class="hero__video hero__video--2" src="assets/video/hero-3.mp4" poster="assets/img/poster-hero-3.jpg" muted loop playsinline preload="metadata"></video>
+      <div class="hero__content">
+        <h2 class="hero__title">SLAY MODE</h2>
+        <p>Plus de volume. Plus de confiance.</p>
+        <a href="boutique.html?cat=boucle" class="btn btn--dark btn--sm">Trouver mon look</a>
+      </div>
+    </div>
+  </div>
+  <button class="round-arrow hero__prev" id="heroPrev" aria-label="Diapositive précédente">‹</button>
+  <button class="round-arrow hero__next" id="heroNext" aria-label="Diapositive suivante">›</button>
+  <div class="hero__bars" id="heroBars"><button aria-label="Diapositive 1"><i></i></button><button aria-label="Diapositive 2"><i></i></button></div>
+  <button class="hero__sound" id="heroPause" aria-label="Mettre la vidéo en pause">❚❚</button>
+</section>
+
+<!-- 2. Bandeau défilant -->
+<div class="marquee marquee--dark" aria-hidden="true">
+  <div class="marquee__track">
+    <span>NOUVEAUX CHEVEUX. NOUVELLE ÈRE. SOIS BELLE. SOIS ICONIQUE. CHOISIS TA PRÉFÉRÉE. •</span>
+    <span>NOUVEAUX CHEVEUX. NOUVELLE ÈRE. SOIS BELLE. SOIS ICONIQUE. CHOISIS TA PRÉFÉRÉE. •</span>
+    <span>NOUVEAUX CHEVEUX. NOUVELLE ÈRE. SOIS BELLE. SOIS ICONIQUE. CHOISIS TA PRÉFÉRÉE. •</span>
+    <span>NOUVEAUX CHEVEUX. NOUVELLE ÈRE. SOIS BELLE. SOIS ICONIQUE. CHOISIS TA PRÉFÉRÉE. •</span>
+  </div>
+</div>
+
+<!-- 3. Meilleures ventes -->
+<section class="bestsellers" id="bestsellers">
+  <div class="container section-head">
+    <div>
+      <h2 class="kicker-title">MEILLEURES VENTES</h2>
+      <p class="sub">Des classiques au frange, des bundles aux bouclées — on s'occupe de vous.</p>
+    </div>
+    <a class="link-arrow" href="boutique.html">Tout voir →</a>
+  </div>
+  <div class="carousel">
+    <button class="round-arrow carousel__prev" data-scroll="-1" aria-label="Précédent">‹</button>
+    <div class="carousel__track" id="bestTrack"></div>
+    <button class="round-arrow carousel__next" data-scroll="1" aria-label="Suivant">›</button>
+  </div>
+</section>
+
+<!-- 4. Produit à la une -->
+<section class="featured" id="produit">
+  <div class="bb" id="featuredBox"></div>
+</section>
+
+<!-- 5. Signature look (vidéo + spotlight) -->
+<section class="signature" id="signature">
+  <video class="signature__bg" src="assets/video/signature.mp4" poster="assets/img/poster-signature.jpg" muted loop playsinline preload="metadata"></video>
+  <div class="signature__spot" id="spot"></div>
+  <div class="signature__content">
+    <p class="eyebrow">IVOIRE &amp; CO. — L'ÉDIT PERRUQUES</p>
+    <h2 class="split">Trouvez votre<br>look signature</h2>
+    <p>L'éclat qui vous trouve, même dans la nuit d'Abidjan.</p>
+    <div class="signature__btns">
+      <a href="produit.html?id=assinie-kinky" class="btn btn--light">ACHETER CETTE PERRUQUE</a>
+      <a href="#edit" class="btn btn--ghost">EXPLORER LES ÉDITS</a>
+    </div>
+  </div>
+  <a href="produit.html?id=assinie-kinky" class="tag-chip"><i></i> L'Assinie Kinky Curl — 155 000 FCFA</a>
+</section>
+
+<!-- 6. L'édit -->
+<section class="edit" id="edit">
+  <div class="container">
+    <h2 class="display">L'édit</h2>
+    <p class="sub">Découvrez les pièces présentées dans ce look.</p>
+    <div class="edit__grid">
+      <div class="edit__images" id="editImages"></div>
+      <div class="edit__list" id="editList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Atouts -->
+<section class="features">
+  <div class="features__item">
+    <svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+    <h3>Design indétectable</h3>
+    <p>Ligne frontale pré-épilée &amp; lace HD transparente qui fond sur toutes les carnations — personne ne saura, sauf si vous le dites.</p>
+  </div>
+  <div class="features__item">
+    <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+    <h3>Cheveux vierges 100 %</h3>
+    <p>Cheveux humains vierges, cuticules alignées : doux, brillants, ils durent des années avec un bon entretien.</p>
+  </div>
+  <div class="features__item">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+    <h3>Par nous, pour nous</h3>
+    <p>Une marque née à Abidjan. Notre mission : que vous vous sentiez reine à chaque fois que vous portez IVOIRE &amp; CO.</p>
+  </div>
+</section>
+
+<!-- 8. Avis -->
+<section class="reviews" id="lookbook">
+  <div class="container center">
+    <h2 class="caps-title">CLIENTES COMBLÉES</h2>
+    <p class="sub">Les vraies reines d'IVOIRE &amp; CO. · <b>4,9/5</b> sur 900+ avis</p>
+  </div>
+  <div class="reviews__track" id="reviewTrack"></div>
+  <div class="reviews__nav">
+    <button class="round-arrow round-arrow--sm" id="revPrev" aria-label="Avis précédent">‹</button>
+    <button class="round-arrow round-arrow--sm" id="revNext" aria-label="Avis suivant">›</button>
+  </div>
+</section>
+
+<!-- 9. Histoire + jeu -->
+<section class="story" id="histoire">
+  <div class="story__img"><img src="assets/img/hero-kente.jpg" alt="Cliente IVOIRE & CO. en pagne" loading="lazy"></div>
+  <div class="story__text">
+    <p class="eyebrow eyebrow--dark">NOTRE HISTOIRE</p>
+    <h2 class="display display--sm">Née entre Cocody et le Plateau</h2>
+    <p>IVOIRE &amp; CO. est née d'une conviction simple : la femme ivoirienne mérite des perruques à la hauteur de son élégance. Lace HD adaptée à notre climat chaud et humide, densités pensées pour nos coiffures, conseils d'installation par nos stylistes à Abidjan.</p>
+    <div class="story__stats">
+      <div><b data-count="12000" data-suffix="+">0</b><span>clientes à travers la Côte d'Ivoire</span></div>
+      <div><b data-count="24" data-suffix="h">0</b><span>livraison à Abidjan</span></div>
+      <div><b data-count="4.9" data-dec="1" data-suffix="/5">0</b><span>note moyenne</span></div>
+    </div>
+    <div class="game" id="jeu">
+      <div class="wheel" id="wheel" aria-hidden="true"><div class="wheel__disc" id="wheelDisc"></div><i class="wheel__pin"></i></div>
+      <div>
+        <h3>Jouer &amp; Gagner</h3>
+        <p>Tournez la roue et gagnez jusqu'à <b>-20 %</b> ou la livraison offerte.</p>
+        <button class="btn btn--dark" id="spinBtn">Tourner la roue</button>
+        <p class="game__result" id="spinResult" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Logo défilant -->
+<div class="marquee marquee--logo" aria-hidden="true">
+  <div class="marquee__track">
+    <span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span>
+    <span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span><span>IVOIRE &amp; CO.</span>
+  </div>
+</div>
+</main>
+
+<div id="shell-bottom"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
